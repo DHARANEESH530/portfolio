@@ -1,0 +1,33 @@
+DHARANEESH  P 
+Phone:  +91 -9384904938  | Email:  dharaneesh20024@gmail.com  | Tamil  Nadu,  India  
+OBJECTIVE  
+ 
+Data Analyst fresher with knowledge of Excel, Power BI,  SQL  and Tableau. Skilled in data cleaning, 
+visualization, and KPI analysis through academic and project work. Passionate about uncovering 
+insights from data to support business performance and decision -making.  
+ 
+EDUCATION  
+Master  of Computer  Applications  (MCA)  – AVS  College  of Arts  and  Science,  Salem,  TN - CGPA:  7.6 
+(Expected 2026)  
+B.Sc  Computer  Science  with  Data  Analytics  – Dr. N.G.P  Arts  and  Science College,  Coimbatore,  TN - 
+CGPA: 7.1 (2023)  
+12th  (HSE),  2020  – 68%  
+10th  (SSLC),  2018  – 93%  
+TECHNICAL  SKILLS  
+Data Analysis & Visualization: Excel (Advanced – Pivot Tables, KPIs), Power BI, Tableau  
+Database & Querying: SQL, MySQL  
+Programming: Python   
+Additional Skills: MongoDB (Basics), HTML (Basics)  
+PROJECTS  
+Order Performance & Risk Analysis Dashboard  
+• Analyzed 50,000+ records  to identify trends in delays, cancellations, and fraud risk  
+• Designed and developed interactive dashboards using Power BI, Excel, and Tableau  with KPIs  
+• Created DAX measures  and performed data cleaning & transformation  for accurate analys is 
+• Implemented What -if analysis  and used Key Influencers visual  to identify drivers of revenue  
+• Developed drill -through reports  for region → customer -level insights and enhanced Data 
+visualization  
+• GitHub Project: View Here  
+SPORTS  ACHIEVEMENTS  
+Represented  Tamil  Nadu  Hockey  team  in SGFI  Nationals  (twice).  
+Participated in Junior Academic Nationals and State -level tournaments . 
+ 
